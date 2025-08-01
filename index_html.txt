@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You, ❤️</title>
+  <style>
+    :root{--radius:16px;--shadow:0 20px 40px rgba(0,0,0,.08);font-family: system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{background:linear-gradient(135deg,#fce4ec,#ffe0b2);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1rem;}
+    .card{background:#fff;max-width:700px;width:100%;border-radius:var(--radius);padding:2rem;position:relative;overflow:hidden;box-shadow:var(--shadow);}
+    .badge{position:absolute;top:1rem;right:1rem;background:#ff4081;color:#fff;padding:.5rem 1rem;border-radius:999px;font-size:.8rem;letter-spacing:1px;}
+    h1{font-size:2.2rem;margin-bottom:.5rem;}
+    p{line-height:1.5;margin-bottom:1rem;}
+    .section{margin-top:1.5rem;}
+    .grid{display:grid;gap:1rem;}
+    .gallery{display:flex;gap:10px;overflow-x:auto;margin-top:.5rem;}
+    .gallery img{width:120px;height:120px;object-fit:cover;border-radius:12px;flex-shrink:0;}
+    .btn{display:inline-block;padding:.75rem 1.25rem;border-radius:999px;background:#ff4081;color:#fff;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .2s;}
+    .btn:active{transform:scale(.95);}
+    .heart{position:absolute;top:50%;left:50%;width:25px;height:25px;pointer-events:none;}
+    .playlist{margin-top:.5rem;}
+    .footer{margin-top:2rem;font-size:.8rem;text-align:center;color:#666;}
+    .fade{opacity:0;transform:translateY(10px);transition:all .8s ease;}
+    .show{opacity:1;transform:translateY(0);}
+  </style>
+</head>
+<body>
+  <div class="card" id="main-card">
+    <div class="badge">Happy Birthday</div>
+    <h1>To My Love ❤️</h1>
+    <p>Hey you — this little corner of the internet is just for you. Open your heart, scroll slowly, and know how much you mean to me.</p><div class="section" id="letter">
+  <h2>Love Letter</h2>
+  <p>I wrote this because sometimes words on paper feel small, but with you, ordinary moments become everything. You make me laugh, think, and feel seen. Thank you for being you. I can’t wait for all the small adventures ahead.</p>
+  <p><em>— With all my heart, Aryya</em></p>
+</div>
+
+<div class="section" id="memories">
+  <h2>Our Memories</h2>
+  <div class="gallery">
+    <!-- Replace src with real photos. You can add more <img> tags -->
+    <img src="https://via.placeholder.com/150?text=Memory+1" alt="Memory 1" />
+    <img src="https://via.placeholder.com/150?text=Memory+2" alt="Memory 2" />
+    <img src="https://via.placeholder.com/150?text=Memory+3" alt="Memory 3" />
+  </div>
+  <p style="font-size:.9rem;">Tip: Swap the placeholder images with your actual photos by replacing the <code>src</code> attribute.</p>
+</div>
+
+<div class="section" id="playlist">
+  <h2>For Your Ears</h2>
+  <p>I made a playlist just for you. Songs that remind me of us, of quiet mornings and silly nights.</p>
+  <div class="playlist">
+    <!-- Replace this link with your actual playlist link -->
+    <a class="btn" href="#" target="_blank" id="playlist-btn">Open Playlist</a>
+  </div>
+</div>
+
+<div class="section" id="surprise">
+  <h2>One More Thing...</h2>
+  <p>Scan the QR on your card and it'll bring you right back here. But if you're seeing this already, guess the next surprise is coming soon. ❤️</p>
+</div>
+
+<div class="footer">Made with love just for you. Replace any placeholder content before sharing.</div>
+
+  </div> <script>
+    // simple entrance animation
+    document.addEventListener('DOMContentLoaded', ()=>{
+      const sections = document.querySelectorAll('.section');
+      sections.forEach((s,i)=>{
+        setTimeout(()=>{s.classList.add('show');}, 200 + i*200);
+      });
+    });
+  </script></body>
+</html>
